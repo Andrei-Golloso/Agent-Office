@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!.github/
+!.github/hooks/
+!.github/hooks/agent-office.json
